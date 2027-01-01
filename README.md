@@ -25,6 +25,13 @@ UnoBook is a planned local-first personal library for physical books, ebooks and
 - [Architecture hypotheses and decision gates](docs/architecture/OVERVIEW.md)
 - [Engineering standards](CONTRIBUTING.md)
 
+### Ecosystem proposal (pending review)
+
+- [Target architecture: local library, reading analytics, public catalog and community](docs/architecture/ECOSYSTEM.md)
+- [Delivery sequence, first vertical slice and proposed implementation backlog](docs/product/ECOSYSTEM-DELIVERY.md)
+
+These proposals do not replace the existing roadmap or approve the 0.0 readiness gate until reviewed.
+
 UnoBook is a working brand; trademark clearance and distribution licensing remain open. Public repository visibility does not constitute a grant of an open-source licence. Until a licence is explicitly selected, do not assume permission to redistribute or reuse the project.
 
 No proprietary books, user data, credentials or third-party source code should be committed.
